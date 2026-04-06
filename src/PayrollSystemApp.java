@@ -253,7 +253,7 @@ class PayrollSystemManager {
             return;
         }
 
-        System.out.println("\n🏢 ALL EMPLOYEES IN PAYROLL SYSTEM 🏢");
+        System.out.println("\n ALL EMPLOYEES IN PAYROLL SYSTEM ");
         for (Employee emp : employees) {
             emp.displayInfo();
         }
@@ -270,7 +270,7 @@ class PayrollSystemManager {
 
     // Display payroll summary
     public void displayPayrollSummary() {
-        System.out.println("\n📊 PAYROLL SUMMARY 📊");
+        System.out.println("\n PAYROLL SUMMARY ");
         System.out.println("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
 
         int fullTimeCount = 0, partTimeCount = 0, contractCount = 0;
@@ -301,7 +301,7 @@ class PayrollSystemManager {
     // Interactive menu system
     public void showMenu() {
         while (true) {
-            System.out.println("\n🏢 PAYROLL MANAGEMENT SYSTEM 🏢");
+            System.out.println("\n PAYROLL MANAGEMENT SYSTEM");
             System.out.println("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
             System.out.println("1. Add Full-Time Employee");
             System.out.println("2. Add Part-Time Employee");
@@ -311,7 +311,7 @@ class PayrollSystemManager {
             System.out.println("6. Remove Employee");
             System.out.println("7. Show Payroll Summary");
             System.out.println("8. Exit");
-            System.out.println("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
+            System.out.println("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ━━━");
             System.out.print("Enter your choice: ");
 
             int choice = scanner.nextInt();
